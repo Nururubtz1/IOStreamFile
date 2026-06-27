@@ -1,0 +1,5 @@
+Laptop;7500000.0;5
+Mouse Wireless;150000.0;15
+Keyboard Mekanik;450000.0;8
+Monitor 24 Inch;1800000.0;4
+Headset Gaming;350000.0;10
